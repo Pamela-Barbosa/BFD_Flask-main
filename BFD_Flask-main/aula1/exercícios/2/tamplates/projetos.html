@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+
+{% block title %}Projetos{% endblock %}
+
+{% block content %}
+    <h1>Meus Projetos</h1>
+    <ul>
+        {% for projeto in projetos %}
+            <li>
+                <strong>{{ projeto.nome }}</strong>
+                <p>{{ projeto.descricao }}</p>
+                <a href="{{ projeto.url }}">Ver mais</a>
+            </li>
+        {% endfor %}
+    </ul>
+{% endblock %}

@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+
+{% block title %}Sobre — Bem-vindo ao meu site{% endblock %}
+
+{% block content %}
+    <h1>Sobre Nós</h1>
+    <p>Este é o meu primeiro site que está sendo construído com Flask e Jinja2.</p>
+    <ul>
+        {% for habilidade in habilidades %}
+            <li>{{ habilidade }}</li>
+        {% endfor %}
+    </ul>
+{% endblock %}
